@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terremotos | Información y Prevención</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      height:100vh;
+      background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1519996529931-28324d5a630e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:850px;
+      animation:fadeIn 2s ease;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      text-transform:uppercase;
+      letter-spacing:3px;
+    }
+
+    .hero p{
+      font-size:1.3rem;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#ff9800;
+      color:white;
+      padding:14px 30px;
+      border-radius:40px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.4s;
+    }
+
+    .btn:hover{
+      background:#ff6f00;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:2.7rem;
+      color:#0b2c52;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#555;
+      font-size:1.1rem;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.12);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:240px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h3{
+      margin-bottom:15px;
+      color:#0b2c52;
+      font-size:1.6rem;
+    }
+
+    .card-content p{
+      color:#444;
+    }
+
+    .info-section{
+      background:#0b2c52;
+      color:white;
+    }
+
+    .info-container{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:40px;
+    }
+
+    .info-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .info-text h2{
+      font-size:2.5rem;
+      margin-bottom:20px;
+    }
+
+    .info-text ul{
+      margin-top:20px;
+      padding-left:20px;
+    }
+
+    .info-text li{
+      margin-bottom:12px;
+    }
+
+    .info-image{
+      flex:1;
+      min-width:300px;
+    }
+
+    .info-image img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    footer{
+      background:#071c33;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+
+      .section-title h2{
+        font-size:2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Los Terremotos</h1>
+      <p>
+        Descubre qué son los terremotos, cómo se forman, cuáles son sus consecuencias
+        y qué medidas de seguridad debemos tomar para proteger nuestras vidas.
+      </p>
+      <a href="#informacion" class="btn">Explorar Información</a>
+    </div>
+  </header>
+
+  <section id="informacion">
+    <div class="section-title">
+      <h2>¿Qué es un terremoto?</h2>
+      <p>Fenómenos naturales que ocurren por movimientos en la corteza terrestre.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Terremoto ciudad">
+        <div class="card-content">
+          <h3>Definición</h3>
+          <p>
+            Un terremoto es un movimiento brusco de la Tierra causado por la liberación
+            de energía acumulada en las placas tectónicas.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=1200&auto=format&fit=crop" alt="Placas tectónicas">
+        <div class="card-content">
+          <h3>¿Cómo se forman?</h3>
+          <p>
+            Se producen cuando las placas tectónicas chocan, se separan o se deslizan,
+            liberando enormes cantidades de energía.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=1200&auto=format&fit=crop" alt="Daños terremoto">
+        <div class="card-content">
+          <h3>Consecuencias</h3>
+          <p>
+            Los terremotos pueden provocar derrumbes, incendios, daños en edificios,
+            tsunamis y pérdidas humanas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div class="info-container">
+      <div class="info-text">
+        <h2>Medidas de Seguridad</h2>
+        <p>
+          Es importante estar preparados antes, durante y después de un terremoto.
+        </p>
+
+        <ul>
+          <li>✔ Mantener la calma y proteger la cabeza.</li>
+          <li>✔ Alejarse de ventanas y objetos peligrosos.</li>
+          <li>✔ Tener una mochila de emergencia.</li>
+          <li>✔ Identificar rutas de evacuación.</li>
+          <li>✔ Seguir las indicaciones de protección civil.</li>
+          <li>✔ No usar elevadores durante el sismo.</li>
+        </ul>
+      </div>
+
+      <div class="info-image">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=1200&auto=format&fit=crop" alt="Seguridad terremotos">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">
+      <h2>Importancia de la Prevención</h2>
+      <p>La educación y la preparación pueden salvar vidas.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="Familia preparada">
+        <div class="card-content">
+          <h3>Preparación Familiar</h3>
+          <p>
+            Tener planes de emergencia y practicar simulacros ayuda a reaccionar mejor
+            en situaciones reales.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Rescate terremoto">
+        <div class="card-content">
+          <h3>Ayuda y Rescate</h3>
+          <p>
+            Después de un terremoto, los equipos de rescate trabajan para ayudar a las
+            personas afectadas y restaurar la seguridad.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>🌍 Página educativa sobre terremotos | Diseño HTML y CSS moderno</p>
+  </footer>
+
+</body>
+</html>
